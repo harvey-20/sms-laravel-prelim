@@ -2,7 +2,7 @@
     @php
         $defaultBack = json_decode($return ?? '{"link":"/", "text":"Back"}');
         $text = $defaultBack->text;
-        $link $defaultBack->link;
+        $link = $defaultBack->link;
     @endphp
     <a href="{{ $link }}" class="inline-flex items-center mb-3 gap-1 text-sm text-gray-600 hover:underline">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
