@@ -7,7 +7,7 @@
             Developed with <span class="text-danger">&#10084;</span>
             by
             <a href="https://ckent.dev/">
-                <span class="font-medium text-primary">Rey Lois Baer</span>
+                <span class="font-medium text-primary">Harvey Magsacay</span>
             </a>
             All rights reserved.
         </span>
